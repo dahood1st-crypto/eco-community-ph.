@@ -1,21 +1,417 @@
-<header>
-  <div class="container navbar">
-    <a class="logo" href="#top" aria-label="ECO Community PH — back to top">
-      <span class="logo-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 21v-9"/>
-          <path d="M12 12c0-4-3-7-7-7 0 4 3 7 7 7Z"/>
-          <path d="M12 14c0-3.3 2.7-6 6-6 0 3.3-2.7 6-6 6Z"/>
-        </svg>
-      </span>
-      ECO / COMMUNITY PH
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECO COMMUNITY PH — Learn. Protect. Act Together.</title>
+<meta name="description" content="ECO COMMUNITY PH is an educational environmental website that helps people understand environmental problems, learn how to protect nature, and join community activities.">
+<meta name="theme-color" content="#0e7c5a">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#home" style="position:absolute;left:-9999px">Skip to content</a>
+
+<!-- HEADER -->
+<header class="site-header" id="header">
+  <div class="container nav-wrap">
+    <a href="#home" class="logo" aria-label="ECO COMMUNITY PH — home">
+      <span class="logo-mark" aria-hidden="true">🌿</span>
+      <span class="logo-text">ECO COMMUNITY<span>PHILIPPINES</span></span>
     </a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">☰ Menu</button>
-    <nav id="nav" aria-label="Primary">
-      <a href="#overview">Overview</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
       <a href="#issues">Issues</a>
-      <a href="#solutions">Solutions</a>
-      <a href="#action">Take Action</a>
+      <a href="#protect">Protect</a>
+      <a href="#act">Get Involved</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
   </div>
 </header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Environmental Science &amp; Community Awareness</span>
+      <h1>Learn. Protect.<br><span class="hl">Act Together.</span></h1>
+      <p class="lead">
+        ECO COMMUNITY PH helps people understand environmental problems,
+        learn practical ways to protect nature, and join activities that make
+        our communities cleaner, greener, and more resilient.
+      </p>
+      <div class="hero-actions">
+        <a href="#issues" class="btn btn-primary">Explore the Issues</a>
+        <a href="#act" class="btn btn-ghost">Join an Activity</a>
+      </div>
+      <ul class="hero-meta">
+        <li><strong>12+</strong><span>Community programs</span></li>
+        <li><strong>3,500+</strong><span>Volunteers trained</span></li>
+        <li><strong>28</strong><span>Barangays reached</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="visual-card">
+        <span class="visual-emoji">🌏</span>
+        <span class="chip chip-1">♻️ Reduce &amp; Reuse</span>
+        <span class="chip chip-2">🌱 Plant Native Trees</span>
+        <span class="chip chip-3">💧 Clean Waterways</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <span class="eyebrow">What is environmental science?</span>
+        <h2>Science that starts in your own backyard.</h2>
+        <p>
+          Environmental science is the study of how living things — including people —
+          interact with the air, water, soil, and energy around them. It connects
+          biology, chemistry, and social science to answer one simple question:
+          <strong>how do we live well without damaging the systems that keep us alive?</strong>
+        </p>
+        <p>
+          At ECO COMMUNITY PH, we turn that science into something everyone can use.
+          No jargon, no lectures — just clear explanations and real actions you can
+          start today.
+        </p>
+        <ul class="about-points">
+          <li><span class="dot">✓</span><span><strong>Understand</strong> the causes and effects of today's environmental problems.</span></li>
+          <li><span class="dot">✓</span><span><strong>Apply</strong> simple, science-based habits at home and in school.</span></li>
+          <li><span class="dot">✓</span><span><strong>Act</strong> with neighbors on projects that create visible local change.</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-cards">
+        <article class="mini-card reveal" data-delay="1">
+          <span class="ico" aria-hidden="true">🔬</span>
+          <h3>Evidence-based</h3>
+          <p>Every lesson and recommendation is grounded in peer-reviewed research and local field data.</p>
+        </article>
+        <article class="mini-card reveal" data-delay="2">
+          <span class="ico" aria-hidden="true">🤝</span>
+          <h3>Community-led</h3>
+          <p>Programs are designed with residents, not for them — because lasting change is shared.</p>
+        </article>
+        <article class="mini-card reveal" data-delay="3">
+          <span class="ico" aria-hidden="true">🌱</span>
+          <h3>Action-focused</h3>
+          <p>We measure success in cleaner waterways, healthier trees, and better waste habits.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ISSUES -->
+<section class="issues" id="issues">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">The problems we face</span>
+      <h2>Six environmental issues you should know</h2>
+      <p>These are the challenges most visible in our communities — and each one has a practical solution.</p>
+    </div>
+
+    <div class="card-grid">
+      <article class="issue-card reveal" data-delay="1">
+        <span class="ico" aria-hidden="true">🌡️</span>
+        <h3>Climate Change</h3>
+        <p>Rising temperatures, stronger typhoons, and unpredictable rainfall threaten food and water security.</p>
+      </article>
+      <article class="issue-card reveal" data-delay="2">
+        <span class="ico" aria-hidden="true">🧴</span>
+        <h3>Plastic Pollution</h3>
+        <p>Single-use plastics break down into microplastics that enter our food chain and waterways.</p>
+      </article>
+      <article class="issue-card reveal" data-delay="3">
+        <span class="ico" aria-hidden="true">🌳</span>
+        <h3>Deforestation</h3>
+        <p>Lost forests mean lost habitats, more flooding, and less carbon absorbed from the air.</p>
+      </article>
+      <article class="issue-card reveal" data-delay="4">
+        <span class="ico" aria-hidden="true">💧</span>
+        <h3>Water Pollution</h3>
+        <p>Untreated waste and runoff contaminate rivers and coastal waters that communities depend on.</p>
+      </article>
+      <article class="issue-card reveal" data-delay="5">
+        <span class="ico" aria-hidden="true">🏭</span>
+        <h3>Air Pollution</h3>
+        <p>Vehicle emissions and open burning cause respiratory illness, especially among children.</p>
+      </article>
+      <article class="issue-card reveal" data-delay="5">
+        <span class="ico" aria-hidden="true">🗑️</span>
+        <h3>Waste Management</h3>
+        <p>Poor segregation and overflowing landfills leak methane, a powerful greenhouse gas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROTECT -->
+<section id="protect">
+  <div class="container">
+    <div class="protect-grid">
+      <div class="reveal">
+        <span class="eyebrow">How to protect nature</span>
+        <h2>Small habits, real impact.</h2>
+        <p style="color:var(--muted)">
+          You don't need to be a scientist to protect the environment. These six habits
+          reduce waste, save resources, and inspire the people around you to do the same.
+        </p>
+      </div>
+
+      <ul class="habit-list">
+        <li class="reveal" data-delay="1">
+          <span class="check" aria-hidden="true">✓</span>
+          <div><strong>Segregate waste at the source</strong>
+          <small>Separate biodegradable, recyclable, and residual waste. It makes recycling actually work.</small></div>
+        </li>
+        <li class="reveal" data-delay="2">
+          <span class="check" aria-hidden="true">✓</span>
+          <div><strong>Bring your own reusable items</strong>
+          <small>A reusable bag, bottle, and container can replace hundreds of single-use plastics each year.</small></div>
+        </li>
+        <li class="reveal" data-delay="3">
+          <span class="check" aria-hidden="true">✓</span>
+          <div><strong>Plant and care for native trees</strong>
+          <small>Native species support local wildlife and need far less maintenance to survive.</small></div>
+        </li>
+        <li class="reveal" data-delay="4">
+          <span class="check" aria-hidden="true">✓</span>
+          <div><strong>Save water and energy at home</strong>
+          <small>Fix leaks, switch off unused appliances, and use natural light whenever possible.</small></div>
+        </li>
+        <li class="reveal" data-delay="5">
+          <span class="check" aria-hidden="true">✓</span>
+          <div><strong>Never dump waste in waterways</strong>
+          <small>Rivers and coasts carry everything downstream — including the pollution we create.</small></div>
+        </li>
+        <li class="reveal" data-delay="5">
+          <span class="check" aria-hidden="true">✓</span>
+          <div><strong>Talk about it</strong>
+          <small>Sharing what you learn multiplies your impact far beyond your own household.</small></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Our impact in numbers">
+  <div class="container stats-grid">
+    <div class="stat">
+      <span class="num" data-target="3500">0</span><span class="plus">+</span>
+      <p>Volunteers engaged</p>
+    </div>
+    <div class="stat">
+      <span class="num" data-target="28">0</span><span class="plus"></span>
+      <p>Barangays reached</p>
+    </div>
+    <div class="stat">
+      <span class="num" data-target="12400">0</span><span class="plus">+</span>
+      <p>Trees planted</p>
+    </div>
+    <div class="stat">
+      <span class="num" data-target="96">0</span><span class="plus">%</span>
+      <p>Households segregating waste</p>
+    </div>
+  </div>
+</section>
+
+<!-- GET INVOLVED -->
+<section id="act">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get involved</span>
+      <h2>Activities that improve your community</h2>
+      <p>Join a program near you. All activities are free, beginner-friendly, and led by trained local volunteers.</p>
+    </div>
+
+    <div class="act-grid">
+      <article class="act-card reveal" data-delay="1">
+        <span class="act-num">PROGRAM 01</span>
+        <span class="ico" aria-hidden="true">🏖️</span>
+        <h3>Coastal Clean-Up</h3>
+        <p>Half-day shoreline clean-ups with proper waste sorting and data recording.</p>
+        <a href="#contact" class="link">Join this activity →</a>
+      </article>
+      <article class="act-card reveal" data-delay="2">
+        <span class="act-num">PROGRAM 02</span>
+        <span class="ico" aria-hidden="true">🌳</span>
+        <h3>Tree Planting Drive</h3>
+        <p>Plant native seedlings and learn how to monitor their survival for a full year.</p>
+        <a href="#contact" class="link">Join this activity →</a>
+      </article>
+      <article class="act-card reveal" data-delay="3">
+        <span class="act-num">PROGRAM 03</span>
+        <span class="ico" aria-hidden="true">♻️</span>
+        <h3>Waste Segregation Workshop</h3>
+        <p>Hands-on training for households, schools, and small businesses on managing waste.</p>
+        <a href="#contact" class="link">Join this activity →</a>
+      </article>
+      <article class="act-card reveal" data-delay="4">
+        <span class="act-num">PROGRAM 04</span>
+        <span class="ico" aria-hidden="true">📚</span>
+        <h3>Eco Education Caravan</h3>
+        <p>Mobile science lessons that bring environmental literacy to remote communities.</p>
+        <a href="#contact" class="link">Join this activity →</a>
+      </article>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-box reveal">
+      <h3>Quick Eco Check</h3>
+      <p>Answer three questions to see how much you already know. No sign-up needed.</p>
+
+      <form id="quizForm" novalidate>
+        <div class="q" data-answer="b">
+          <p>1. Which action reduces plastic waste the most?</p>
+          <label><input type="radio" name="q1" value="a"> Buying bottled water every day</label>
+          <label><input type="radio" name="q1" value="b"> Carrying a reusable bottle and bag</label>
+          <label><input type="radio" name="q1" value="c"> Burning plastic wrappers at home</label>
+        </div>
+
+        <div class="q" data-answer="c">
+          <p>2. Why are native trees better for reforestation?</p>
+          <label><input type="radio" name="q2" value="a"> They grow faster than any other plant</label>
+          <label><input type="radio" name="q2" value="b"> They need chemical fertilizer to survive</label>
+          <label><input type="radio" name="q2" value="c"> They support local wildlife and need less care</label>
+        </div>
+
+        <div class="q" data-answer="a">
+          <p>3. What should you do with biodegradable waste?</p>
+          <label><input type="radio" name="q3" value="a"> Compost it or keep it in a separate bin</label>
+          <label><input type="radio" name="q3" value="b"> Mix it with plastic so it is easier to collect</label>
+          <label><input type="radio" name="q3" value="c"> Throw it into the nearest river</label>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="submit" class="btn btn-primary">Check My Answers</button>
+          <button type="reset" class="btn btn-ghost" id="quizReset">Try Again</button>
+        </div>
+
+        <p class="quiz-result" id="quizResult" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's act together.</h2>
+      <p>Send us a message to join a program, request a workshop, or partner with us.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p>
+          We reply within two working days. For urgent concerns about illegal dumping
+          or tree cutting, please contact your local barangay office directly.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <span class="ico" aria-hidden="true">📍</span>
+            <div><strong>Community Hub</strong><small>Barangay Hall Annex, Philippines</small></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">✉️</span>
+            <div><strong>Email</strong><small>hello@ecocommunityph.org</small></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">📞</span>
+            <div><strong>Phone</strong><small>+63 (0) 2 8123 4567</small></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">🕒</span>
+            <div><strong>Office Hours</strong><small>Monday – Friday, 8:00 AM – 5:00 PM</small></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" data-delay="1" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="I'd like to join the coastal clean-up…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-mark" aria-hidden="true">🌿</span>
+          <span class="logo-text">ECO COMMUNITY<span>PHILIPPINES</span></span>
+        </div>
+        <p>Learn. Protect. Act Together. An educational initiative for environmental science and community awareness.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#issues">Issues</a></li>
+          <li><a href="#protect">Protect</a></li>
+          <li><a href="#act">Get Involved</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#act">Coastal Clean-Up</a></li>
+          <li><a href="#act">Tree Planting</a></li>
+          <li><a href="#act">Waste Workshop</a></li>
+          <li><a href="#act">Eco Caravan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> ECO COMMUNITY PH. All rights reserved.</span>
+      <span>Built for education and community awareness.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
